@@ -1,4 +1,5 @@
 <template>
+  <CloudBanner />
   <MainHeader />
 
   <div class="relative -top-[65px]">

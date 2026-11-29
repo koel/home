@@ -16,6 +16,9 @@
             <a class="block px-5 py-3" href="#plus">Koel Plus</a>
           </li>
           <li>
+            <a class="block px-5 py-3" href="https://onkoel.com">Cloud</a>
+          </li>
+          <li>
             <a class="block px-5 py-3" href="#mobile">Mobile Apps</a>
           </li>
           <li>

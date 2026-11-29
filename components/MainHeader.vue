@@ -22,6 +22,9 @@
               <a class="opacity-70 hover:opacity-100" href="#plus">Koel Plus</a>
             </li>
             <li>
+              <a class="opacity-70 hover:opacity-100" href="https://onkoel.com">Cloud</a>
+            </li>
+            <li>
               <a class="opacity-70 hover:opacity-100" href="#mobile">Mobile Apps</a>
             </li>
           </ul>
