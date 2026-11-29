@@ -39,7 +39,8 @@
             Learn more
           </a>
           <a
-            class="lemonsqueezy-button inline-block transition-all bg-pink-700 ring-inset hover:ring-1 hover:ring-pink-400 px-6 py-3 rounded-md hover:bg-pink-600"
+            data-polar-checkout
+            class="inline-block transition-all bg-pink-700 ring-inset hover:ring-1 hover:ring-pink-400 px-6 py-3 rounded-md hover:bg-pink-600"
             :href="purchasePlusUrl"
           >
             Buy Koel Plus
@@ -53,5 +54,5 @@
 <script setup lang="ts">
 import { plusFeatures, purchasePlusUrl } from '@/config'
 
-onMounted(() => window.createLemonSqueezy()) // @ts-ignore
+onMounted(() => window.Polar?.EmbedCheckout.init()) // @ts-ignore
 </script>

@@ -14,8 +14,9 @@ export default defineNuxtConfig({
       },
       script: [
         {
-          src: 'https://app.lemonsqueezy.com/js/lemon.js',
+          src: 'https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.6.0/dist/embed.global.js',
           defer: true,
+          'data-auto-init': '',
         },
       ],
     }
